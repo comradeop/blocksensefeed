@@ -1,0 +1,23 @@
+{
+  "name": "blocksense-dapp",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "checkfeeds": "node scripts/checkFeedsBatch.js",
+    "findlive": "node scripts/findLiveFeeds.js"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "node-fetch": "^2.6.7",
+    "vite": "^7.1.2"
+  }
+}
